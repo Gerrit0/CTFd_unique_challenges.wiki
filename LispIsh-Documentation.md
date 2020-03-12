@@ -24,7 +24,7 @@ The following builtin functions exist:
 | `or` | 0+ | True if at least one argument is truthy, otherwise false. |
 | `not` | 1 | Inverts the truthiness of the argument. `(not 1)` is false, `(not 0)` is true. |
 | `+` | 0+ | Sums the arguments, if no arguments are provided produces 0. `(add 1 2 3)` is `6`. |
-| `-` | 0+ | Starts with the first argument, and subtracts each argument after it from the initial value. `(sub 4 1 2)` is `1`, `(sub)` is `0`. If only one argument is provided, returns the negation of it. `(- 1)` is equivalent to `(- 0 1)`. |
+| `-` | 1+ | Starts with the first argument, and subtracts each argument after it from the initial value. `(sub 4 1 2)` is `1`. If only one argument is provided, returns the negation of it. `(- 1)` is equivalent to `(- 0 1)`. |
 | `max` | 1+ | Returns the maximum of the arguments, `(max 1 2)` is `2`. |
 | `min` | 1+ | Returns the minimum of the arguments, `(min 1 2)` is `1`. |
 | `>` | 2+ | Checks if each argument provided is greater than the argument following it. `(> 1 2)` is false because `1 > 2` is false. `(> 3 2 1)` is true because `3 > 2` and `2 > 1`. |
