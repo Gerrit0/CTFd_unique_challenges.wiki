@@ -1,0 +1,1 @@
+Welcome to the CTFd_unique_challenges wiki!
