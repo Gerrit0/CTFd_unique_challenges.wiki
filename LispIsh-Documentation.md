@@ -37,6 +37,7 @@ In addition to the default language functions, the advanced requirements page pr
 | **Function** | **Arguments** | **Description** |
 | --- | --- | --- |
 | `completed` | 0+ | For each argument, if it is an integer, look up the challenge with that ID. If the argument is a string, look up the challenge having that name. If any of the challenges have not been completed, returns false. Otherwise, returns true. |
+| `in-cohort` | 0+ | True if the current user is in all of the specified cohorts, behaves the same as `completed` for cohorts instead of challenges. |
 | `before` | 1 | Returns true if the current time is before the given time. Time may be specified as an integer, which will be treated as the epoch time, or as a string with format YYYY-MM-DD or YYYY-MM-DD HH:MM. |
 | `after` | 1 | Logical inverse of `before`. |
 | `user-email` | 0 | Returns the current user's email. |
